@@ -1,0 +1,4 @@
+interface:
+  display_name: "Idea to Guide"
+  short_description: "Biến ý tưởng thành guide triển khai"
+  default_prompt: "Use $idea2guide to turn my idea into phased implementation guides without modifying source code."
